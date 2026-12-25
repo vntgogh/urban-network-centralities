@@ -1,0 +1,5 @@
+city,morphology_type,n_nodes,n_edges,n_weakly_connected,largest_wcc_ratio,n_self_loops,mean_degree,bbox_area_km2,osmnx_version,networkx_version
+Toledo,self-organized,478,872,9,0.9456066945606695,1,3.6485355648535567,3.832994654452878,2.2.0,3.7
+Siena,self-organized,416,734,3,0.9927884615384616,0,3.5288461538461537,3.537023931273288,2.2.0,3.7
+La Plata,planned,452,822,1,1.0,0,3.6371681415929205,3.996479924380219,2.2.0,3.7
+Chandigarh,planned,520,1110,8,0.9576923076923077,2,4.269230769230769,4.027000070277753,2.2.0,3.7

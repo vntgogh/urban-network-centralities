@@ -1,0 +1,22 @@
+{
+  "city": "Chandigarh",
+  "morphology_type": "planned",
+  "source_graph": "chandigarh_77ab64a1d5.graphml",
+  "crs": "EPSG:32643",
+  "status": "complete",
+  "max_nodes": null,
+  "seed": 42,
+  "n_nodes_information": 498,
+  "n_nodes_input": 520,
+  "n_nodes_lcc": 498,
+  "pct_nodes_kept": 95.76923076923077,
+  "n_components": 8,
+  "n_edges_input": 1110,
+  "n_edges_lcc": 689,
+  "n_self_loops_removed": 2,
+  "max_straightness_node": 0.7912126569748045,
+  "max_straightness_pair_ratio": 1.001953826443379,
+  "duration_s": 26.83,
+  "osmnx_version": "2.2.0",
+  "networkx_version": "3.7"
+}

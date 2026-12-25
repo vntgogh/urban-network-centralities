@@ -1,0 +1,17 @@
+{
+  "city": "La Plata",
+  "params": {
+    "lat": -34.9214,
+    "lon": -57.9545,
+    "dist_m": 1000,
+    "network_type": "drive",
+    "dist_type": "bbox",
+    "simplify": true,
+    "retain_all": true
+  },
+  "overpass_url": "https://overpass.private.coffee/api",
+  "crs": "EPSG:32721",
+  "downloaded_at": "2026-12-21T23:22:46+00:00",
+  "osmnx_version": "2.2.0",
+  "networkx_version": "3.7"
+}

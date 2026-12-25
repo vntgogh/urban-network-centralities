@@ -1,0 +1,22 @@
+{
+  "city": "Toledo",
+  "morphology_type": "self-organized",
+  "source_graph": "toledo_4763c13d5c.graphml",
+  "crs": "EPSG:32630",
+  "status": "complete",
+  "max_nodes": null,
+  "seed": 42,
+  "n_nodes_information": 452,
+  "n_nodes_input": 478,
+  "n_nodes_lcc": 452,
+  "pct_nodes_kept": 94.56066945606695,
+  "n_components": 9,
+  "n_edges_input": 872,
+  "n_edges_lcc": 584,
+  "n_self_loops_removed": 1,
+  "max_straightness_node": 0.7903916337049989,
+  "max_straightness_pair_ratio": 1.0021917039260357,
+  "duration_s": 17.43,
+  "osmnx_version": "2.2.0",
+  "networkx_version": "3.7"
+}

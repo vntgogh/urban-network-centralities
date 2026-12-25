@@ -1,0 +1,22 @@
+{
+  "city": "La Plata",
+  "morphology_type": "planned",
+  "source_graph": "la-plata_3801bdc973.graphml",
+  "crs": "EPSG:32721",
+  "status": "complete",
+  "max_nodes": null,
+  "seed": 42,
+  "n_nodes_information": 452,
+  "n_nodes_input": 452,
+  "n_nodes_lcc": 452,
+  "pct_nodes_kept": 100.0,
+  "n_components": 1,
+  "n_edges_input": 822,
+  "n_edges_lcc": 821,
+  "n_self_loops_removed": 0,
+  "max_straightness_node": 0.9067662217494997,
+  "max_straightness_pair_ratio": 1.0019089993690662,
+  "duration_s": 20.61,
+  "osmnx_version": "2.2.0",
+  "networkx_version": "3.7"
+}

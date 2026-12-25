@@ -1,0 +1,22 @@
+{
+  "city": "Siena",
+  "morphology_type": "self-organized",
+  "source_graph": "siena_9ce55251c4.graphml",
+  "crs": "EPSG:32632",
+  "status": "complete",
+  "max_nodes": null,
+  "seed": 42,
+  "n_nodes_information": 413,
+  "n_nodes_input": 416,
+  "n_nodes_lcc": 413,
+  "pct_nodes_kept": 99.27884615384616,
+  "n_components": 3,
+  "n_edges_input": 734,
+  "n_edges_lcc": 537,
+  "n_self_loops_removed": 0,
+  "max_straightness_node": 0.7246837875536384,
+  "max_straightness_pair_ratio": 1.0027397217967517,
+  "duration_s": 11.87,
+  "osmnx_version": "2.2.0",
+  "networkx_version": "3.7"
+}

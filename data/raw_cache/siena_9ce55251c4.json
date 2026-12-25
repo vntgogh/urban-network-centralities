@@ -1,0 +1,17 @@
+{
+  "city": "Siena",
+  "params": {
+    "lat": 43.3188,
+    "lon": 11.3308,
+    "dist_m": 1000,
+    "network_type": "drive",
+    "dist_type": "bbox",
+    "simplify": true,
+    "retain_all": true
+  },
+  "overpass_url": "https://overpass.private.coffee/api",
+  "crs": "EPSG:32632",
+  "downloaded_at": "2026-12-21T23:18:45+00:00",
+  "osmnx_version": "2.2.0",
+  "networkx_version": "3.7"
+}

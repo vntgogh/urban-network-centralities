@@ -1,0 +1,27 @@
+# Échantillon pilote : 4 extraits urbains absents de Crucitti et al. (2006).
+seed: 42                # réservé aux étapes aléatoires ultérieures ; sans effet sur l'extraction
+
+extraction:             # paramètres identiques pour toutes les villes
+  dist_m: 1000          # demi-côté du carré centré sur (lat, lon) : fenêtre de 2 km x 2 km
+  dist_type: "bbox"
+  network_type: "drive"
+  simplify: true
+  retain_all: true      # garder toutes les composantes, sinon l'audit de connexité est trivial
+
+cities:
+  - name: "Toledo"
+    country: "Spain"
+    morphology_type: "self-organized"   # centre historique médiéval
+    center: [39.8581, -4.0226]          # (lat, lon)
+  - name: "Siena"
+    country: "Italy"
+    morphology_type: "self-organized"   # centre historique médiéval
+    center: [43.3188, 11.3308]
+  - name: "La Plata"
+    country: "Argentina"
+    morphology_type: "planned"          # plan en damier avec diagonales (1882)
+    center: [-34.9214, -57.9545]
+  - name: "Chandigarh"
+    country: "India"
+    morphology_type: "planned"          # ville nouvelle, plan en secteurs (Le Corbusier)
+    center: [30.7410, 76.7822]
